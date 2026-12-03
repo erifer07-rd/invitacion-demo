@@ -2,7 +2,7 @@
 
 Página web interactiva diseñada como una **invitación personalizada** para un día de actividades al aire libre. El objetivo fue convertir una invitación tradicional en una experiencia digital atractiva, clara y fácil de usar desde el celular.
 
-🔗 **Ver la página en vivo:** https://erifer07-rd.github.io/invitacion-ulises/
+🔗 **Ver la página en vivo:** https://erifer07-rd.github.io/invitacion-demo/
 
 ## ✨ Características
 - **Diseño oscuro y elegante** con tipografía destacada y detalles en dorado.
